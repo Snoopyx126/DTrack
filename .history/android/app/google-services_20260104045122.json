@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "72875569650",
+    "project_id": "deliverytrack-64d30",
+    "storage_bucket": "deliverytrack-64d30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72875569650:android:c71285bce1adbfdb71bb6b",
+        "android_client_info": {
+          "package_name": "com.rubens.deliverytrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1hO0mbyOYV-69DuGulTi_kJBQ61xdZ-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

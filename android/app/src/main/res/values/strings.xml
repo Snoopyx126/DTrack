@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DeliveryTracker</string>
+    <string name="title_activity_main">DeliveryTracker</string>
+    <string name="package_name">com.rubens.deliverytrack</string>
+    <string name="custom_url_scheme">com.rubens.deliverytrack</string>
+</resources>
